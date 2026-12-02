@@ -34,6 +34,12 @@ I lead technical teams in biotech and write software for new genomics technologi
 <td>An addicting set of Kraken-enhancing tools.</td>
 </tr>
 <tr>
+<td><a href="https://github.com/clintval/squint">squint</a></td>
+<td><a href="https://www.rust-lang.org/"><img alt="Language" src="https://img.shields.io/badge/language-rust-dea588.svg"></a></td>
+<td><a href="http://bioconda.github.io/recipes/squint/README.html"><img alt="Install with bioconda" src="https://img.shields.io/badge/Install%20with-bioconda-brightgreen.svg"></a></td>
+<td>See SAM, BAM and CRAM templates at a glance, in color.</td>
+</tr>
+<tr>
 <td><a href="https://github.com/clintval/unmux">unmux</a></td>
 <td><a href="https://www.rust-lang.org/"><img alt="Language" src="https://img.shields.io/badge/language-rust-dea588.svg"></a></td>
 <td><a href="http://bioconda.github.io/recipes/unmux/README.html"><img alt="Install with bioconda" src="https://img.shields.io/badge/Install%20with-bioconda-brightgreen.svg"></a></td>
