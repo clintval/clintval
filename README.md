@@ -66,7 +66,7 @@ I lead technical teams in biotech and write software for new genomics technologi
 <tr>
 <td><a href="https://github.com/clintval/spillsort">spillsort</a></td>
 <td><a href="https://www.rust-lang.org/"><img alt="Language" src="https://img.shields.io/badge/language-rust-dea588.svg"></a></td>
-<td><a href="https://pypi.org/project/spillsort/"><img alt="PyPI Release" src="https://img.shields.io/pypi/v/spillsort.svg?label=pypi%20package"></a></td>
+<td><a href="https://anaconda.org/conda-forge/spillsort"><img alt="Install with conda-forge" src="https://img.shields.io/badge/Install%20with-conda--forge-brightgreen.svg"></a></td>
 <td>Sort more items than fit in memory.</td>
 </tr>
 <tr>
