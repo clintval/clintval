@@ -28,6 +28,12 @@ I lead technical teams in biotech and write software for new genomics technologi
 <td>Evaluate baits in a hybrid selection panel.</td>
 </tr>
 <tr>
+<td><a href="https://github.com/clintval/igvlink">igvlink</a></td>
+<td><a href="https://www.rust-lang.org/"><img alt="Language" src="https://img.shields.io/badge/language-rust-dea588.svg"></a></td>
+<td><a href="https://github.com/clintval/homebrew-igvlink"><img alt="Install with Homebrew" src="https://img.shields.io/badge/Install%20with-homebrew-brightgreen.svg"></a></td>
+<td>Open igv:// links in IGV, starting IGV if needed.</td>
+</tr>
+<tr>
 <td><a href="https://github.com/clintval/krak">krak</a></td>
 <td><a href="https://www.rust-lang.org/"><img alt="Language" src="https://img.shields.io/badge/language-rust-dea588.svg"></a></td>
 <td><a href="http://bioconda.github.io/recipes/krak/README.html"><img alt="Install with bioconda" src="https://img.shields.io/badge/Install%20with-bioconda-brightgreen.svg"></a></td>
